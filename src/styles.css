@@ -24,7 +24,6 @@ body {
   background: #fff;
 }
 .foto { display: block; width: 100%; }
-.foto-ultima { margin-top: 4px; }
 .album { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
 
 /* Portada: la pareja sin fondo, enmarcada por las ramas */
@@ -144,3 +143,6 @@ footer {
 @media (max-width: 480px) {
   html, body { background: #fff; }
 }
+
+/* Fotos en blanco y negro */
+.pareja, .foto { filter: grayscale(1); }

@@ -66,7 +66,6 @@ export default function App() {
         <img className="foto" src="./foto-laguna.jpg" alt="Carla y Javier abrazados junto a una laguna" />
         <img className="foto" src="./foto-fiesta.jpg" alt="Carla y Javier en una fiesta" />
       </div>
-      <img className="foto foto-ultima" src="./ultima.jpeg" alt="Carla y Javier abrazados y sonriendo" />
     </main>
   )
 }
