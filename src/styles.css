@@ -24,8 +24,22 @@ body {
   background: #fff;
 }
 .foto { display: block; width: 100%; }
+.foto-ultima { margin-top: 4px; }
+.album { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
 
-header { position: relative; isolation: isolate; padding: 12rem 1.5rem 3rem; }
+/* Portada: la pareja sin fondo, enmarcada por las ramas */
+.portada {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-top: 3.5rem;
+  background: linear-gradient(#fff 8%, var(--salvia-claro));
+}
+.pareja { width: 82%; }
+
+header { padding: 2.5rem 1.5rem 3rem; }
 .rama { position: absolute; z-index: -1; width: 62%; mix-blend-mode: multiply; pointer-events: none; }
 .rama-izq { top: 0; left: 0; }
 .rama-der { top: 0; right: 0; width: 48%; transform: scaleX(-1); }
@@ -43,7 +57,7 @@ h2 { font-size: 1.25rem; font-weight: 600; }
   white-space: nowrap;
   color: var(--salvia);
 }
-.nombres span { font: italic 400 .9em/1 'Cormorant Garamond', Georgia, serif; -webkit-text-stroke: .6px currentColor; margin: 0 .05em; }
+.nombres span { font: 400 .8em/1 'Parisienne', cursive; -webkit-text-stroke: .4px currentColor; margin: 0 .08em; }
 .invitado { font-size: 1.9rem; font-style: italic; }
 .frase { max-width: 28ch; margin: .25rem auto 0; }
 
@@ -82,24 +96,40 @@ h2 { font-size: 1.25rem; font-weight: 600; }
   text-decoration: none;
 }
 
-.confirmar { position: relative; padding: 4.5rem 1.5rem 0; }
+.confirmar { padding-top: 4.5rem; }
+.confirmar h2 { padding: 0 1rem; font-size: clamp(1.05rem, 5.4vw, 1.5rem); font-weight: 600; color: #4a5f47; }
 .rama-abajo { right: 0; bottom: 0; width: 55%; transform: rotate(180deg); }
-.circulo {
-  position: relative;
+.franja {
   display: grid;
-  place-items: center;
-  width: 150px;
-  height: 150px;
-  margin: 1.5rem auto 1rem;
-  border-radius: 50%;
-  background: var(--salvia);
-  box-shadow: 0 0 0 8px var(--salvia-claro);
-  color: #fff;
-  font-size: 1.5rem;
-  font-weight: 600;
-  text-decoration: none;
+  grid-template-rows: 80px;
+  place-content: center;
+  grid-template-columns: 100%;
+  justify-items: center;
+  align-items: center;
+  margin: 3.25rem 0 2.5rem;
+  background: #99aa97;
 }
-.boton:hover, .circulo:hover { background: #4c6149; }
+.circulo {
+  display: grid;
+  place-content: center;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #48533f;
+  border-right-color: #dbe6d8;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E"), linear-gradient(170deg, #a9c4a6 5%, #82987f 50%, #56654f);
+  background-blend-mode: soft-light, normal;
+  box-shadow: 4px 8px 16px #0004, inset 0 0 0 1px #ffffff55;
+  color: #fff;
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-transform: uppercase;
+  text-decoration: none;
+  text-shadow: 0 1px 2px #0005;
+}
+.boton:hover { background: #4c6149; }
+.circulo:hover { filter: brightness(1.08); }
 a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 12px; }
 
 footer {
