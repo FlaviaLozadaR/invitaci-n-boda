@@ -23,20 +23,8 @@ body {
   overflow: hidden;
   background: #fff;
 }
-.foto { display: block; width: 100%; }
-.album { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
 
-/* Portada: la pareja sin fondo, enmarcada por las ramas */
-.portada {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  padding-top: 3.5rem;
-  background: linear-gradient(#fff 8%, var(--salvia-claro));
-}
-.pareja { width: 82%; }
+.portada { display: block; width: 100%; }
 
 header { padding: 2.5rem 1.5rem 3rem; }
 .rama { position: absolute; z-index: -1; width: 62%; mix-blend-mode: multiply; pointer-events: none; }
@@ -143,6 +131,3 @@ footer {
 @media (max-width: 480px) {
   html, body { background: #fff; }
 }
-
-/* Fotos en blanco y negro */
-.pareja, .foto { filter: grayscale(1); }
