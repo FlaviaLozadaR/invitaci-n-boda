@@ -55,6 +55,7 @@ export default function App() {
 
       <footer>
         <img className="rama rama-abajo" src="./eucalipto.jpg" alt="" />
+        <img className="rama rama-abajo-izq" src="./eucalipto.jpg" alt="" />
         ¡Nos vemos pronto!
       </footer>
     </main>

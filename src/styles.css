@@ -85,7 +85,8 @@ h2 { font-size: 1.25rem; font-weight: 600; }
 
 .confirmar { padding-top: 4.5rem; }
 .confirmar h2 { padding: 0 1rem; font-size: clamp(1.05rem, 5.4vw, 1.5rem); font-weight: 600; color: #4a5f47; }
-.rama-abajo { right: 0; bottom: 0; width: 55%; transform: rotate(180deg); }
+.rama-abajo { right: 0; bottom: 0; width: 50%; transform: rotate(180deg); }
+.rama-abajo-izq { left: 0; bottom: 0; width: 50%; transform: scaleY(-1); }
 .franja {
   display: grid;
   grid-template-rows: 80px;
@@ -131,3 +132,39 @@ footer {
 @media (max-width: 480px) {
   html, body { background: #fff; }
 }
+
+/* Círculo de la fecha: mismo acabado que el botón, con aro interior */
+.fecha strong {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  background: linear-gradient(165deg, #93ab8e, var(--salvia) 55%, #4c6149);
+  box-shadow: 0 0 0 5px #fff, 0 0 0 6px #99aa97, 0 8px 18px #0003;
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+  text-shadow: 0 1px 3px #0004;
+}
+.fecha strong::after {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid #ffffffa6;
+  border-radius: 50%;
+}
+.fecha span { text-transform: uppercase; letter-spacing: .14em; font-size: 1.15rem; font-weight: 600; }
+
+/* Ramitas doradas sobre un velo de acuarela, a los costados */
+.lugar, .confirmar { position: relative; isolation: isolate; }
+.lugar::before, .lugar::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 76px;
+  height: 228px;
+  background: url('/mancha.svg') center / contain no-repeat;
+  pointer-events: none;
+}
+.lugar::before { left: 0; bottom: -52px; }
+.lugar::after { right: 0; top: -6px; transform: scaleX(-1); }
